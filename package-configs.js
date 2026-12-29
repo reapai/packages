@@ -38,7 +38,7 @@ npx ai-video mcp vscode
 Or the universal one-liner:
 
 \`\`\`bash
-npx add-mcp https://docs.reap.video/mcp
+npx add-mcp https://mcp.reap.video/mcp
 \`\`\`
 
 ## What reap does
@@ -63,7 +63,7 @@ Free plan available. Paid plans start at $10/mo. [See pricing →](https://reap.
 | App | https://reap.video |
 | Documentation | https://docs.reap.video |
 | API Reference | https://docs.reap.video/api-reference |
-| MCP Server | https://docs.reap.video/mcp |
+| MCP Server | https://mcp.reap.video/mcp |
 | Agent Skills | \`npx skills add https://docs.reap.video\` |
 
 ## License
@@ -113,7 +113,7 @@ npx clip-video mcp claude
 Or:
 
 \`\`\`bash
-npx add-mcp https://docs.reap.video/mcp
+npx add-mcp https://mcp.reap.video/mcp
 \`\`\`
 
 ## Features
@@ -265,7 +265,7 @@ npx reap-ai mcp windsurf     # Windsurf
 Or use the universal installer:
 
 \`\`\`bash
-npx add-mcp https://docs.reap.video/mcp
+npx add-mcp https://mcp.reap.video/mcp
 \`\`\`
 
 ## Platform
@@ -295,7 +295,7 @@ npx add-mcp https://docs.reap.video/mcp
 - **App**: https://reap.video
 - **Docs**: https://docs.reap.video
 - **API**: https://docs.reap.video/api-reference
-- **MCP**: https://docs.reap.video/mcp
+- **MCP**: https://mcp.reap.video/mcp
 - **Skills**: \`npx skills add https://docs.reap.video\`
 - **Pricing**: https://reap.video/pricing
 
@@ -399,7 +399,7 @@ npx ai-editor mcp vscode
 Or the universal installer:
 
 \`\`\`bash
-npx add-mcp https://docs.reap.video/mcp
+npx add-mcp https://mcp.reap.video/mcp
 \`\`\`
 
 ## What the AI editor does

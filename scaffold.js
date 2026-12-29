@@ -20,14 +20,14 @@ for (const [pkg, config] of Object.entries(PACKAGES)) {
     name: pkg,
     version: "0.1.3",
     description: config.description,
-    bin: { [pkg]: "./cli.js" },
+    bin: { [pkg]: "cli.js" },
     keywords: config.keywords,
     author: "reap <hello@reap.video> (https://reap.video)",
     license: "MIT",
     homepage: config.homepage,
     repository: {
       type: "git",
-      url: "https://github.com/reapai/packages",
+      url: "git+https://github.com/reapai/packages.git",
     },
     engines: {
       node: ">=16",
