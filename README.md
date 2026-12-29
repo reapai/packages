@@ -73,7 +73,7 @@ reap is an AI video processing platform that turns long-form content into short-
 - **App**: https://reap.video
 - **Docs**: https://docs.reap.video
 - **API**: https://docs.reap.video/api-reference
-- **MCP**: https://mcp.reap.video/mcp
+- **MCP**: [Setup guide](https://reap.video/mcp), server address `https://mcp.reap.video/mcp`
 - **Pricing**: https://reap.video/pricing
 
 ## License
