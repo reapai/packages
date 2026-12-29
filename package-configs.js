@@ -155,7 +155,7 @@ MIT © [reap](https://reap.video)
 
 Generate publish-ready short clips from any long video using AI. No timeline editing, no manual scrubbing — just upload and get clips.
 
-Built on [reap](https://reap.video), the AI video engine behind 396,000+ clips generated.
+Built on [reap](https://reap.video), the AI video engine behind 1.3M+ videos created.
 
 ## The problem
 
@@ -206,7 +206,7 @@ npx ai-clips mcp vscode
 
 | Metric | Value |
 |--------|-------|
-| Clips generated | 396,000+ |
+| Videos created | 1.3M+ |
 | Users | 16,000+ |
 | Caption languages | 98+ |
 | Dubbing languages | 80+ |
@@ -535,7 +535,7 @@ MIT © [reap](https://reap.video)
 
 AI-powered clip generation. Feed it a long video, get back the best moments — captioned, reframed, and ready to post.
 
-Built on [reap](https://reap.video)'s video engine — 396,000+ clips generated and counting.
+Built on [reap](https://reap.video)'s video engine — 1.3M+ videos created and counting.
 
 ## What makes clip-ai different
 
@@ -740,7 +740,7 @@ MIT © [reap](https://reap.video)
 
 Turn any long video into TikTok, YouTube Shorts, and Instagram Reels — automatically. Upload once, get 10-20 publish-ready shorts with captions, reframing, and engagement scoring.
 
-Powered by [reap](https://reap.video) — 396,000+ shorts generated.
+Powered by [reap](https://reap.video) — 1.3M+ videos created.
 
 ## The math
 
