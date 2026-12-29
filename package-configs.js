@@ -80,7 +80,7 @@ MIT © [reap](https://reap.video)
 
 Turn any long video into scroll-stopping short clips. \`clip-video\` uses AI to find the best moments in podcasts, interviews, webinars, and vlogs, then cuts, reframes, and captions them for TikTok, Instagram Reels, and YouTube Shorts.
 
-Powered by [reap](https://reap.video) — the AI video clipper trusted by 16,000+ creators.
+Powered by [reap](https://reap.video) — the AI video clipper trusted by 100k+ creators.
 
 ## How it works
 
@@ -207,7 +207,7 @@ npx ai-clips mcp vscode
 | Metric | Value |
 |--------|-------|
 | Videos created | 1.3M+ |
-| Users | 16,000+ |
+| Creators | 100k+ |
 | Caption languages | 98+ |
 | Dubbing languages | 80+ |
 | Avg clips per video | ~17 |
@@ -463,7 +463,7 @@ MIT © [reap](https://reap.video)
 
 One video in, 20+ social clips out. \`repurpose-video\` uses AI to transform podcasts, webinars, interviews, and long-form content into a full month of social media posts.
 
-Powered by [reap](https://reap.video) — AI video repurposing trusted by 16,000+ creators and teams.
+Powered by [reap](https://reap.video) — AI video repurposing trusted by 100k+ creators and teams.
 
 ## The repurposing math
 
@@ -661,7 +661,7 @@ MIT © [reap](https://reap.video)
 
 The AI video editor that replaces timelines with text. Edit through the transcript, auto-clip highlights, add animated captions in 98+ languages, and dub in 80+ languages.
 
-Built by [reap](https://reap.video) — trusted by 16,000+ creators and teams.
+Built by [reap](https://reap.video) — trusted by 100k+ creators and teams.
 
 ## What makes this different from Premiere, Resolve, or CapCut?
 
