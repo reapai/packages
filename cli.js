@@ -31,7 +31,7 @@ function handleDefault() {
 \x1b[1m\x1b[36m🎬 reap — AI Video Clipping & Repurposing\x1b[0m
 
   Turn long videos into viral shorts, captions, and social posts.
-  Powered by reap.video — 16,000+ creators, 396,000+ clips generated.
+  Powered by reap.video — 16,000+ creators, 1.3M+ videos created.
 
 \x1b[1mInstall agent skills:\x1b[0m
   \x1b[33mnpx skills add ${SKILLS_SOURCE}\x1b[0m
