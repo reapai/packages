@@ -43,12 +43,12 @@ npx add-mcp https://mcp.reap.video/mcp
 
 ## What reap does
 
-- **[AI Video Clipping](https://reap.video/tools/ai-video-clipping)** — Detects high-engagement moments and cuts them into vertical shorts for TikTok, Reels, and YouTube Shorts
-- **[AI Caption Generator](https://reap.video/tools/ai-captioning)** — Animated subtitles in 98+ languages with word-level highlighting and 50+ style presets
-- **[AI Dubbing](https://reap.video)** — Natural voice dubbing in 80+ languages, not robotic TTS
+- **[AI Video Clipping](https://reap.video/clipping)** — Detects high-engagement moments and cuts them into vertical shorts for TikTok, Reels, and YouTube Shorts
+- **[AI Caption Generator](https://reap.video/captions)** — Animated subtitles in 98+ languages with word-level highlighting and 50+ style presets
+- **[AI Dubbing](https://reap.video/ai-dubbing)** — Natural voice dubbing in 80+ languages, not robotic TTS
 - **[AI Video Editor](https://reap.video/ai-video-editor)** — Edit through the transcript, remove filler words, clean noise, add B-roll
-- **[Smart Reframing](https://reap.video/tools/ai-video-clipping)** — Speaker-tracked cropping for any aspect ratio (9:16, 1:1, 4:5)
-- **[Social Scheduler](https://reap.video)** — Publish and schedule clips directly to YouTube, TikTok, Instagram, and LinkedIn
+- **[Smart Reframing](https://reap.video/auto-reframe)** — Speaker-tracked cropping for any aspect ratio (9:16, 1:1, 4:5)
+- **[Social Scheduler](https://reap.video/social-media-scheduler)** — Publish and schedule clips directly to YouTube, TikTok, Instagram, and LinkedIn
 - **[REST API](https://docs.reap.video/api-reference)** — Programmatic access to every feature with async processing and webhooks
 - **[MCP Server](https://reap.video/mcp)** — Use reap from Claude, Cursor, VS Code, Windsurf, or any MCP client
 
@@ -63,7 +63,7 @@ Free plan available. Paid plans start at $10/mo. [See pricing →](https://reap.
 | App | https://reap.video |
 | Documentation | https://docs.reap.video |
 | API Reference | https://docs.reap.video/api-reference |
-| MCP Server | https://mcp.reap.video/mcp |
+| MCP Server | [Setup guide](https://reap.video/mcp), server address \`https://mcp.reap.video/mcp\` |
 | Agent Skills | \`npx skills add https://docs.reap.video\` |
 
 ## License
@@ -75,7 +75,7 @@ MIT © [reap](https://reap.video)
   "clip-video": {
     description: "AI video clipper — turn long videos into viral TikTok, Reels, and YouTube Shorts automatically",
     keywords: ["clip video", "video clipper", "clip video online", "video clipping tool", "cut video into clips", "video to shorts", "long video to shorts", "auto clip video", "ai clipper", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# clip-video
 
 Turn any long video into scroll-stopping short clips. \`clip-video\` uses AI to find the best moments in podcasts, interviews, webinars, and vlogs, then cuts, reframes, and captions them for TikTok, Instagram Reels, and YouTube Shorts.
@@ -120,12 +120,12 @@ npx add-mcp https://mcp.reap.video/mcp
 
 | Feature | What it does |
 |---------|-------------|
-| [AI Clip Detection](https://reap.video/tools/ai-video-clipping) | Finds high-engagement moments using transcript + visual analysis |
-| [Speaker Reframing](https://reap.video/tools/ai-video-clipping) | Tracks the speaker's face and crops to vertical automatically |
-| [Animated Captions](https://reap.video/tools/ai-captioning) | 50+ caption styles with word-by-word animation in 98+ languages |
-| [Virality Scoring](https://reap.video/tools/ai-video-clipping) | Ranks clips by predicted engagement so you post the best ones first |
-| [AI Dubbing](https://reap.video) | Dub your clips into 80+ languages with natural-sounding voices |
-| [Social Publishing](https://reap.video) | Schedule and publish clips to TikTok, YouTube, Instagram, and LinkedIn |
+| [AI Clip Detection](https://reap.video/clipping) | Finds high-engagement moments using transcript + visual analysis |
+| [Speaker Reframing](https://reap.video/auto-reframe) | Tracks the speaker's face and crops to vertical automatically |
+| [Animated Captions](https://reap.video/captions) | 50+ caption styles with word-by-word animation in 98+ languages |
+| [Virality Scoring](https://reap.video/clipping) | Ranks clips by predicted engagement so you post the best ones first |
+| [AI Dubbing](https://reap.video/ai-dubbing) | Dub your clips into 80+ languages with natural-sounding voices |
+| [Social Publishing](https://reap.video/social-media-scheduler) | Schedule and publish clips to TikTok, YouTube, Instagram, and LinkedIn |
 | [REST API](https://docs.reap.video/api-reference) | Automate clipping at scale with async webhooks |
 | [MCP Server](https://reap.video/mcp) | Clip videos from Claude, Cursor, or any MCP-compatible agent |
 
@@ -150,7 +150,7 @@ MIT © [reap](https://reap.video)
   "ai-clips": {
     description: "Generate AI-powered short clips from long videos — automated clipping for social media at scale",
     keywords: ["ai clips", "ai clip generator", "ai short clips", "generate clips ai", "auto generate video clips", "ai highlight clips", "short form video ai", "ai shorts generator", "social media clips ai", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# ai-clips
 
 Generate publish-ready short clips from any long video using AI. No timeline editing, no manual scrubbing — just upload and get clips.
@@ -194,11 +194,11 @@ npx ai-clips mcp vscode
 
 ## Capabilities
 
-- **[AI Clipping](https://reap.video/tools/ai-video-clipping)** — Multi-signal analysis: face focus, voice tone, pacing, and transcript highlights
-- **[Captioning](https://reap.video/tools/ai-captioning)** — 98+ languages, 50+ animated styles, word-level timing
-- **[Dubbing](https://reap.video)** — Localize clips into 80+ languages with natural AI voices
+- **[AI Clipping](https://reap.video/clipping)** — Multi-signal analysis: face focus, voice tone, pacing, and transcript highlights
+- **[Captioning](https://reap.video/captions)** — 98+ languages, 50+ animated styles, word-level timing
+- **[Dubbing](https://reap.video/ai-dubbing)** — Localize clips into 80+ languages with natural AI voices
 - **[B-Roll Generation](https://reap.video/ai-video-editor)** — AI-generated B-roll to fill visual gaps
-- **[Scheduling](https://reap.video)** — Built-in calendar for publishing across all platforms
+- **[Scheduling](https://reap.video/social-media-scheduler)** — Built-in calendar for publishing across all platforms
 - **[API](https://docs.reap.video/api-reference)** — Batch process videos programmatically with webhook callbacks
 - **[MCP](https://reap.video/mcp)** — Use from Claude, Cursor, Windsurf, VS Code, or any MCP client
 
@@ -272,12 +272,12 @@ npx add-mcp https://mcp.reap.video/mcp
 
 | Feature | Details |
 |---------|---------|
-| [AI Video Clipping](https://reap.video/tools/ai-video-clipping) | Prompt-first clip detection with virality scoring |
-| [AI Captioning](https://reap.video/tools/ai-captioning) | 98+ languages, 50+ animated styles, word-level sync |
-| [AI Dubbing](https://reap.video) | 80+ languages with natural voice synthesis |
+| [AI Video Clipping](https://reap.video/clipping) | Prompt-first clip detection with virality scoring |
+| [AI Captioning](https://reap.video/captions) | 98+ languages, 50+ animated styles, word-level sync |
+| [AI Dubbing](https://reap.video/ai-dubbing) | 80+ languages with natural voice synthesis |
 | [AI Video Editor](https://reap.video/ai-video-editor) | Transcript-based editing, filler removal, noise cleanup, B-roll |
-| [Smart Reframing](https://reap.video/tools/ai-video-clipping) | Speaker-tracked cropping for 9:16, 1:1, 4:5, 16:9 |
-| [Social Scheduler](https://reap.video) | Direct publishing to YouTube, TikTok, Instagram, LinkedIn |
+| [Smart Reframing](https://reap.video/auto-reframe) | Speaker-tracked cropping for 9:16, 1:1, 4:5, 16:9 |
+| [Social Scheduler](https://reap.video/social-media-scheduler) | Direct publishing to YouTube, TikTok, Instagram, LinkedIn |
 | [REST API](https://docs.reap.video/api-reference) | Full programmatic access with async processing and webhooks |
 | [MCP Server](https://reap.video/mcp) | Agent-ready interface for Claude, Cursor, VS Code, and more |
 | [Agent Skills](https://docs.reap.video) | \`npx skills add https://docs.reap.video\` |
@@ -295,7 +295,7 @@ npx add-mcp https://mcp.reap.video/mcp
 - **App**: https://reap.video
 - **Docs**: https://docs.reap.video
 - **API**: https://docs.reap.video/api-reference
-- **MCP**: https://mcp.reap.video/mcp
+- **MCP**: [Setup guide](https://reap.video/mcp), server address \`https://mcp.reap.video/mcp\`
 - **Skills**: \`npx skills add https://docs.reap.video\`
 - **Pricing**: https://reap.video/pricing
 
@@ -348,11 +348,11 @@ npx reap-video mcp claude
 
 ## Everything reap does
 
-- [AI Video Clipping](https://reap.video/tools/ai-video-clipping) — Find and extract the best moments automatically
-- [AI Captioning](https://reap.video/tools/ai-captioning) — Animated subtitles in 98+ languages
-- [AI Dubbing](https://reap.video) — Voice dubbing in 80+ languages
+- [AI Video Clipping](https://reap.video/clipping) — Find and extract the best moments automatically
+- [AI Captioning](https://reap.video/captions) — Animated subtitles in 98+ languages
+- [AI Dubbing](https://reap.video/ai-dubbing) — Voice dubbing in 80+ languages
 - [AI Video Editor](https://reap.video/ai-video-editor) — Transcript editing, filler removal, B-roll
-- [Social Scheduler](https://reap.video) — Calendar-based publishing to all platforms
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Calendar-based publishing to all platforms
 - [REST API](https://docs.reap.video/api-reference) — Automate everything programmatically
 - [MCP Server](https://reap.video/mcp) — Agent-ready video processing
 
@@ -410,11 +410,11 @@ npx add-mcp https://mcp.reap.video/mcp
 | [Filler Word Removal](https://reap.video/ai-video-editor) | Automatically detect and remove "um", "uh", "like", "you know" |
 | [Noise Cleanup](https://reap.video/ai-video-editor) | AI-powered background noise reduction for clean, studio-quality audio |
 | [AI B-Roll](https://reap.video/ai-video-editor) | Generate contextual B-roll to cover jump cuts and add visual interest |
-| [Animated Captions](https://reap.video/tools/ai-captioning) | 98+ languages, 50+ styles with word-level animation and highlighting |
-| [AI Dubbing](https://reap.video) | Natural voice dubbing in 80+ languages — not robotic TTS |
-| [Smart Reframing](https://reap.video/tools/ai-video-clipping) | Speaker-tracked cropping for 9:16, 1:1, 4:5, and 16:9 |
-| [AI Clipping](https://reap.video/tools/ai-video-clipping) | Find and extract the best moments from long videos automatically |
-| [Social Scheduler](https://reap.video) | Publish edited clips directly to TikTok, YouTube, Instagram, and LinkedIn |
+| [Animated Captions](https://reap.video/captions) | 98+ languages, 50+ styles with word-level animation and highlighting |
+| [AI Dubbing](https://reap.video/ai-dubbing) | Natural voice dubbing in 80+ languages — not robotic TTS |
+| [Smart Reframing](https://reap.video/auto-reframe) | Speaker-tracked cropping for 9:16, 1:1, 4:5, and 16:9 |
+| [AI Clipping](https://reap.video/clipping) | Find and extract the best moments from long videos automatically |
+| [Social Scheduler](https://reap.video/social-media-scheduler) | Publish edited clips directly to TikTok, YouTube, Instagram, and LinkedIn |
 
 ## reap vs traditional editors
 
@@ -442,8 +442,8 @@ npx add-mcp https://mcp.reap.video/mcp
 | Resource | URL |
 |----------|-----|
 | AI Video Editor | https://reap.video/ai-video-editor |
-| AI Clipping | https://reap.video/tools/ai-video-clipping |
-| AI Captioning | https://reap.video/tools/ai-captioning |
+| AI Clipping | https://reap.video/clipping |
+| AI Captioning | https://reap.video/captions |
 | API Reference | https://docs.reap.video/api-reference |
 | MCP Server | https://reap.video/mcp |
 | Agent Skills | \`npx skills add https://docs.reap.video\` |
@@ -515,8 +515,8 @@ npx repurpose-video mcp claude
 
 ## Tools
 
-- [AI Video Clipping](https://reap.video/tools/ai-video-clipping)
-- [AI Captioning](https://reap.video/tools/ai-captioning)
+- [AI Video Clipping](https://reap.video/clipping)
+- [AI Captioning](https://reap.video/captions)
 - [AI Video Editor](https://reap.video/ai-video-editor)
 - [REST API](https://docs.reap.video/api-reference)
 - [MCP Server](https://reap.video/mcp)
@@ -530,7 +530,7 @@ MIT © [reap](https://reap.video)
   "clip-ai": {
     description: "AI-powered clip generator — extract highlights, add captions, and reframe videos for every social platform",
     keywords: ["clip ai", "ai clip", "ai clip maker", "ai highlight generator", "ai video highlights", "automatic video clips", "smart video clipper", "ai clip creator", "extract highlights ai", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# clip-ai
 
 AI-powered clip generation. Feed it a long video, get back the best moments — captioned, reframed, and ready to post.
@@ -570,12 +570,12 @@ npx clip-ai mcp vscode
 
 ## Full feature set
 
-- [AI Clipping](https://reap.video/tools/ai-video-clipping) — Multi-signal highlight detection with prompt-first control
-- [Animated Captions](https://reap.video/tools/ai-captioning) — 98+ languages, 50+ styles, word-level animation
-- [AI Dubbing](https://reap.video) — Natural voice dubbing in 80+ languages
-- [Smart Reframing](https://reap.video/tools/ai-video-clipping) — Speaker-tracked cropping for vertical, square, and widescreen
+- [AI Clipping](https://reap.video/clipping) — Multi-signal highlight detection with prompt-first control
+- [Animated Captions](https://reap.video/captions) — 98+ languages, 50+ styles, word-level animation
+- [AI Dubbing](https://reap.video/ai-dubbing) — Natural voice dubbing in 80+ languages
+- [Smart Reframing](https://reap.video/auto-reframe) — Speaker-tracked cropping for vertical, square, and widescreen
 - [B-Roll](https://reap.video/ai-video-editor) — AI-generated visuals to enhance clips
-- [Social Scheduler](https://reap.video) — Publish directly to TikTok, YouTube, Instagram, LinkedIn
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Publish directly to TikTok, YouTube, Instagram, LinkedIn
 - [API](https://docs.reap.video/api-reference) — Programmatic clip generation at scale
 - [MCP](https://reap.video/mcp) — Agent-ready clipping from any AI client
 
@@ -592,7 +592,7 @@ MIT © [reap](https://reap.video)
   "video-clips": {
     description: "Create video clips from long content — AI clipping, captioning, and publishing for TikTok, YouTube Shorts, and Reels",
     keywords: ["video clips", "make video clips", "create video clips", "video clips maker", "short video clips", "video clips for social media", "video clips generator", "youtube video clips", "tiktok video clips", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# video-clips
 
 Create short video clips from long-form content automatically. Upload a podcast, webinar, interview, or vlog and get social-ready clips for TikTok, YouTube Shorts, Instagram Reels, and LinkedIn.
@@ -628,12 +628,12 @@ npx video-clips mcp claude
 
 | Feature | Description |
 |---------|-------------|
-| [AI Clip Detection](https://reap.video/tools/ai-video-clipping) | Finds the highest-engagement moments in your video |
-| [Animated Captions](https://reap.video/tools/ai-captioning) | 98+ languages, 50+ animated styles |
-| [AI Dubbing](https://reap.video) | Dub clips into 80+ languages with natural voices |
-| [Vertical Reframing](https://reap.video/tools/ai-video-clipping) | Auto-crop to 9:16, 1:1, or 4:5 with speaker tracking |
+| [AI Clip Detection](https://reap.video/clipping) | Finds the highest-engagement moments in your video |
+| [Animated Captions](https://reap.video/captions) | 98+ languages, 50+ animated styles |
+| [AI Dubbing](https://reap.video/ai-dubbing) | Dub clips into 80+ languages with natural voices |
+| [Vertical Reframing](https://reap.video/auto-reframe) | Auto-crop to 9:16, 1:1, or 4:5 with speaker tracking |
 | [B-Roll Generation](https://reap.video/ai-video-editor) | AI-generated visuals for talking-head content |
-| [Social Publishing](https://reap.video) | Schedule clips to TikTok, YouTube, Instagram, LinkedIn |
+| [Social Publishing](https://reap.video/social-media-scheduler) | Schedule clips to TikTok, YouTube, Instagram, LinkedIn |
 | [REST API](https://docs.reap.video/api-reference) | Batch processing with webhook notifications |
 | [MCP Server](https://reap.video/mcp) | Use from Claude, Cursor, VS Code, or any MCP agent |
 
@@ -669,37 +669,37 @@ Traditional editors make you scrub timelines frame-by-frame. reap's AI video edi
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-video-editor setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-video-editor mcp cursor
 npx ai-video-editor mcp claude
 npx ai-video-editor mcp vscode
-\\\`\\\`\\\`
+\`\`\`
 
 ## Full Feature Set
 
 | Feature | Description |
 |---------|-------------|
 | [Transcript Editing](https://reap.video/ai-video-editor) | Edit video by editing text — cut, rearrange, trim |
-| [AI Clipping](https://reap.video/tools/ai-video-clipping) | Auto-detect viral moments from long-form content |
-| [Animated Captions](https://reap.video/tools/ai-captioning) | 98+ languages, 50+ styles, word-level animation |
-| [AI Dubbing](https://reap.video) | Natural voice dubbing in 80+ languages |
+| [AI Clipping](https://reap.video/clipping) | Auto-detect viral moments from long-form content |
+| [Animated Captions](https://reap.video/captions) | 98+ languages, 50+ styles, word-level animation |
+| [AI Dubbing](https://reap.video/ai-dubbing) | Natural voice dubbing in 80+ languages |
 | [Filler Removal](https://reap.video/ai-video-editor) | Auto-remove "um", "uh", "like", "you know" |
 | [Noise Cleanup](https://reap.video/ai-video-editor) | Studio-quality audio from any recording |
 | [AI B-Roll](https://reap.video/ai-video-editor) | Generated visuals to fill jump cuts |
-| [Smart Reframing](https://reap.video/tools/ai-video-clipping) | Speaker-tracked crop for 9:16, 1:1, 4:5, 16:9 |
-| [Social Scheduler](https://reap.video) | Publish to TikTok, YouTube, Instagram, LinkedIn |
+| [Smart Reframing](https://reap.video/auto-reframe) | Speaker-tracked crop for 9:16, 1:1, 4:5, 16:9 |
+| [Social Scheduler](https://reap.video/social-media-scheduler) | Publish to TikTok, YouTube, Instagram, LinkedIn |
 | [REST API](https://docs.reap.video/api-reference) | Automate editing at scale |
 | [MCP Server](https://reap.video/mcp) | Edit videos from any AI agent |
 
@@ -735,7 +735,7 @@ MIT © [reap](https://reap.video)
   "ai-shorts": {
     description: "AI shorts generator — turn long videos into TikTok, YouTube Shorts, and Instagram Reels automatically",
     keywords: ["ai shorts", "ai shorts generator", "ai shorts maker", "youtube shorts ai", "tiktok shorts ai", "instagram reels ai", "auto generate shorts", "long video to shorts ai", "short form video ai", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# ai-shorts
 
 Turn any long video into TikTok, YouTube Shorts, and Instagram Reels — automatically. Upload once, get 10-20 publish-ready shorts with captions, reframing, and engagement scoring.
@@ -755,22 +755,22 @@ Each short comes with animated captions (98+ languages), vertical reframing, eng
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-shorts setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-shorts mcp cursor
 npx ai-shorts mcp claude
-\\\`\\\`\\\`
+\`\`\`
 
 ## How it works
 
@@ -781,11 +781,11 @@ npx ai-shorts mcp claude
 
 ## Features
 
-- [AI Clip Detection](https://reap.video/tools/ai-video-clipping) — Multi-signal highlight discovery
-- [Animated Captions](https://reap.video/tools/ai-captioning) — 98+ languages, 50+ styles
-- [AI Dubbing](https://reap.video) — Localize shorts into 80+ languages
-- [Smart Reframing](https://reap.video/tools/ai-video-clipping) — Speaker-tracked vertical cropping
-- [Social Scheduler](https://reap.video) — Built-in calendar for multi-platform publishing
+- [AI Clip Detection](https://reap.video/clipping) — Multi-signal highlight discovery
+- [Animated Captions](https://reap.video/captions) — 98+ languages, 50+ styles
+- [AI Dubbing](https://reap.video/ai-dubbing) — Localize shorts into 80+ languages
+- [Smart Reframing](https://reap.video/auto-reframe) — Speaker-tracked vertical cropping
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Built-in calendar for multi-platform publishing
 - [API](https://docs.reap.video/api-reference) — Automate short generation at scale
 - [MCP](https://reap.video/mcp) — Generate shorts from any AI agent
 
@@ -802,7 +802,7 @@ MIT © [reap](https://reap.video)
   "video-to-shorts": {
     description: "Convert long videos to shorts — AI-powered video to TikTok, Reels, and YouTube Shorts converter",
     keywords: ["video to shorts", "long video to shorts", "convert video to shorts", "video to youtube shorts", "video to tiktok", "video to reels", "video converter shorts", "make shorts from video", "video shorts maker", "mcp"],
-    homepage: "https://reap.video/tools/ai-video-clipping",
+    homepage: "https://reap.video/clipping",
     readme: `# video-to-shorts
 
 Convert any long video into shorts for TikTok, YouTube, and Instagram. Paste a URL or upload a file — AI handles the clipping, captioning, reframing, and formatting.
@@ -817,22 +817,22 @@ Built on [reap](https://reap.video)'s video engine.
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx video-to-shorts setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx video-to-shorts mcp cursor
 npx video-to-shorts mcp claude
-\\\`\\\`\\\`
+\`\`\`
 
 ## Supported conversions
 
@@ -846,12 +846,12 @@ npx video-to-shorts mcp claude
 
 ## What's included
 
-- [AI Clipping](https://reap.video/tools/ai-video-clipping) — Finds the best moments in your video
-- [Vertical Reframing](https://reap.video/tools/ai-video-clipping) — Speaker-tracked 9:16 crop
-- [Animated Captions](https://reap.video/tools/ai-captioning) — 98+ languages, 50+ styles
-- [AI Dubbing](https://reap.video) — 80+ languages for global reach
-- [Engagement Scoring](https://reap.video/tools/ai-video-clipping) — Know which shorts to post first
-- [Social Publishing](https://reap.video) — Schedule to all platforms from one calendar
+- [AI Clipping](https://reap.video/clipping) — Finds the best moments in your video
+- [Vertical Reframing](https://reap.video/auto-reframe) — Speaker-tracked 9:16 crop
+- [Animated Captions](https://reap.video/captions) — 98+ languages, 50+ styles
+- [AI Dubbing](https://reap.video/ai-dubbing) — 80+ languages for global reach
+- [Engagement Scoring](https://reap.video/clipping) — Know which shorts to post first
+- [Social Publishing](https://reap.video/social-media-scheduler) — Schedule to all platforms from one calendar
 - [API](https://docs.reap.video/api-reference) — Batch convert videos programmatically
 - [MCP](https://reap.video/mcp) — Convert videos from any AI agent
 
@@ -868,7 +868,7 @@ MIT © [reap](https://reap.video)
   "video-dub": {
     description: "AI video dubbing CLI — dub videos into 80+ languages with natural-sounding AI voices",
     keywords: ["video dub", "ai dubbing", "dub video", "video dubbing tool", "ai voice dubbing", "translate video audio", "multilingual video", "video localization", "ai dub", "mcp"],
-    homepage: "https://reap.video",
+    homepage: "https://reap.video/ai-dubbing",
     readme: `# video-dub
 
 Dub any video into 80+ languages with natural-sounding AI voices. Not robotic TTS — actual voice dubbing that preserves tone, pacing, and emotion.
@@ -881,41 +881,41 @@ Powered by [reap](https://reap.video) — the only AI video platform with clippi
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx video-dub setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx video-dub mcp cursor
 npx video-dub mcp claude
-\\\`\\\`\\\`
+\`\`\`
 
 ## Supported languages
 
 80+ dubbing languages including: English, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Chinese (Mandarin), Hindi, Arabic, Turkish, Indonesian, Vietnamese, Thai, Dutch, Polish, Russian, Swedish, and many more.
 
 Use the API to get the full list:
-\\\`\\\`\\\`
+\`\`\`
 GET https://public.reap.video/api/v1/automation/get-dubbing-languages
-\\\`\\\`\\\`
+\`\`\`
 
 ## The full reap platform
 
 Dubbing is just one part of the pipeline. reap also gives you:
 
-- [AI Clipping](https://reap.video/tools/ai-video-clipping) — Turn long videos into short clips
-- [Animated Captions](https://reap.video/tools/ai-captioning) — Subtitles in 98+ languages
+- [AI Clipping](https://reap.video/clipping) — Turn long videos into short clips
+- [Animated Captions](https://reap.video/captions) — Subtitles in 98+ languages
 - [AI Video Editor](https://reap.video/ai-video-editor) — Transcript-based editing, filler removal, B-roll
-- [Smart Reframing](https://reap.video/tools/ai-video-clipping) — Auto-crop for any aspect ratio
-- [Social Scheduler](https://reap.video) — Publish to every platform from one calendar
+- [Smart Reframing](https://reap.video/auto-reframe) — Auto-crop for any aspect ratio
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Publish to every platform from one calendar
 - [REST API](https://docs.reap.video/api-reference) — Automate dubbing at scale
 - [MCP Server](https://reap.video/mcp) — Dub videos from any AI agent
 
@@ -932,7 +932,7 @@ MIT © [reap](https://reap.video)
   "captions-ai": {
     description: "AI caption generator — animated video captions and subtitles in 98+ languages with 50+ style presets",
     keywords: ["captions ai", "ai captions", "auto captions", "video captions ai", "caption generator ai", "automatic captions", "ai subtitle generator", "animated captions", "video subtitles ai", "mcp"],
-    homepage: "https://reap.video/tools/ai-captioning",
+    homepage: "https://reap.video/captions",
     readme: `# captions-ai
 
 Generate animated video captions in 98+ languages. Word-by-word highlighting, 50+ style presets, emoji support, and platform-ready formatting for TikTok, YouTube, Instagram, and LinkedIn.
@@ -948,22 +948,22 @@ Powered by [reap](https://reap.video).
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx captions-ai setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx captions-ai mcp cursor
 npx captions-ai mcp claude
-\\\`\\\`\\\`
+\`\`\`
 
 ## Caption features
 
@@ -981,11 +981,11 @@ npx captions-ai mcp claude
 
 Captions are part of the complete reap platform:
 
-- [AI Clipping](https://reap.video/tools/ai-video-clipping) — Auto-clip highlights from long videos
-- [AI Dubbing](https://reap.video) — Voice dubbing in 80+ languages
+- [AI Clipping](https://reap.video/clipping) — Auto-clip highlights from long videos
+- [AI Dubbing](https://reap.video/ai-dubbing) — Voice dubbing in 80+ languages
 - [AI Video Editor](https://reap.video/ai-video-editor) — Transcript editing, noise cleanup, B-roll
-- [Smart Reframing](https://reap.video/tools/ai-video-clipping) — Vertical crop with speaker tracking
-- [Social Scheduler](https://reap.video) — Publish captioned clips everywhere
+- [Smart Reframing](https://reap.video/auto-reframe) — Vertical crop with speaker tracking
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Publish captioned clips everywhere
 - [REST API](https://docs.reap.video/api-reference) — Batch caption generation
 - [MCP Server](https://reap.video/mcp) — Add captions from any AI agent
 
@@ -1002,7 +1002,7 @@ MIT © [reap](https://reap.video)
   "ai-captions": {
     description: "Auto-generate video captions with AI — 98+ languages, animated styles, word-level sync, and subtitle translation",
     keywords: ["ai captions", "ai caption", "auto caption video", "ai subtitles", "generate captions ai", "video captions automatic", "ai closed captions", "caption video ai", "subtitle generator ai", "mcp"],
-    homepage: "https://reap.video/tools/ai-captioning",
+    homepage: "https://reap.video/captions",
     readme: `# ai-captions
 
 Auto-generate accurate video captions with AI. 98+ languages, animated word-by-word styles, emoji highlights, and built-in translation — ready for TikTok, YouTube Shorts, Instagram Reels, and LinkedIn.
@@ -1017,23 +1017,23 @@ AI captions: upload a video, get perfectly synced animated captions in seconds. 
 
 ## Quick Start
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-captions setup
-\\\`\\\`\\\`
+\`\`\`
 
 ## Add AI Agent Skills
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx skills add https://docs.reap.video
-\\\`\\\`\\\`
+\`\`\`
 
 ## MCP Server
 
-\\\`\\\`\\\`bash
+\`\`\`bash
 npx ai-captions mcp cursor
 npx ai-captions mcp claude
 npx ai-captions mcp vscode
-\\\`\\\`\\\`
+\`\`\`
 
 ## What you get
 
@@ -1049,10 +1049,10 @@ npx ai-captions mcp vscode
 
 AI captions is one piece of reap. You also get:
 
-- [AI Video Clipping](https://reap.video/tools/ai-video-clipping) — Turn long videos into viral shorts
-- [AI Dubbing](https://reap.video) — Natural voice dubbing in 80+ languages
+- [AI Video Clipping](https://reap.video/clipping) — Turn long videos into viral shorts
+- [AI Dubbing](https://reap.video/ai-dubbing) — Natural voice dubbing in 80+ languages
 - [AI Video Editor](https://reap.video/ai-video-editor) — Transcript editing, filler removal, B-roll
-- [Social Scheduler](https://reap.video) — Publish everywhere from one calendar
+- [Social Scheduler](https://reap.video/social-media-scheduler) — Publish everywhere from one calendar
 - [REST API](https://docs.reap.video/api-reference) — Automate captioning at any scale
 - [MCP Server](https://reap.video/mcp) — Caption videos from any AI agent
 - [Agent Skills](https://docs.reap.video) — \`npx skills add https://docs.reap.video\`
