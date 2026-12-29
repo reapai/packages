@@ -31,7 +31,7 @@ npx reap-ai mcp windsurf     # Windsurf
 Or use the universal installer:
 
 ```bash
-npx add-mcp https://docs.reap.video/mcp
+npx add-mcp https://mcp.reap.video/mcp
 ```
 
 ## Packages
@@ -73,7 +73,7 @@ reap is an AI video processing platform that turns long-form content into short-
 - **App**: https://reap.video
 - **Docs**: https://docs.reap.video
 - **API**: https://docs.reap.video/api-reference
-- **MCP**: https://docs.reap.video/mcp
+- **MCP**: https://mcp.reap.video/mcp
 - **Pricing**: https://reap.video/pricing
 
 ## License

@@ -4,7 +4,9 @@ const { execSync, spawn } = require("child_process");
 const fs = require("fs");
 const path = require("path");
 
-const MCP_URL = "https://docs.reap.video/mcp";
+const MCP_URL = "https://mcp.reap.video/mcp";
+// Docs-search server that 0.1.1 and earlier installed by mistake.
+const OLD_MCP_URL = "https://docs.reap.video/mcp";
 const APP_URL = "https://reap.video";
 const DOCS_URL = "https://docs.reap.video";
 const API_URL = "https://docs.reap.video/api-reference";
@@ -140,47 +142,38 @@ function handleMcp(args) {
   const configs = {
     claude: {
       label: "Claude Desktop",
-      file: "claude_desktop_config.json",
-      config: JSON.stringify(
-        { mcpServers: { reap: { url: MCP_URL } } },
-        null,
-        2
-      ),
+      steps: `  1. Open \x1b[36mhttps://claude.ai/settings/connectors\x1b[0m (or Settings → Connectors in the app)
+  2. Click \x1b[1mAdd custom connector\x1b[0m
+  3. Name: \x1b[36mReap\x1b[0m   URL: \x1b[36m${MCP_URL}\x1b[0m
+  4. Click \x1b[1mConnect\x1b[0m and sign in to reap`,
     },
     "claude-code": {
       label: "Claude Code",
-      file: "Terminal",
-      config: `claude mcp add reap ${MCP_URL}`,
-      isCommand: true,
+      steps: `  Run this in your terminal, then use \x1b[1m/mcp\x1b[0m in Claude Code to sign in:
+
+  \x1b[36mclaude mcp add --transport http --scope user reap ${MCP_URL}\x1b[0m`,
     },
     cursor: {
       label: "Cursor",
-      file: ".cursor/mcp.json",
-      config: JSON.stringify(
-        { mcpServers: { reap: { url: MCP_URL } } },
-        null,
-        2
-      ),
       writePath: ".cursor/mcp.json",
+      key: "mcpServers",
+      server: { url: MCP_URL },
     },
     vscode: {
       label: "VS Code",
-      file: ".vscode/mcp.json",
-      config: JSON.stringify(
-        { mcpServers: { reap: { url: MCP_URL } } },
-        null,
-        2
-      ),
       writePath: ".vscode/mcp.json",
+      key: "servers",
+      server: { type: "http", url: MCP_URL },
     },
     windsurf: {
       label: "Windsurf",
-      file: "~/.windsurf/mcp.json",
-      config: JSON.stringify(
-        { mcpServers: { reap: { url: MCP_URL } } },
+      steps: `  In Cascade's MCP settings, choose \x1b[1mOpen MCP config file\x1b[0m, add this, and restart Windsurf:
+
+\x1b[36m${JSON.stringify(
+        { mcpServers: { reap: { serverUrl: MCP_URL } } },
         null,
         2
-      ),
+      )}\x1b[0m`,
     },
   };
 
@@ -205,40 +198,45 @@ function handleMcp(args) {
     return;
   }
 
-  const { label, file, config, isCommand, writePath } = configs[client];
+  const { label, steps, writePath, key, server } = configs[client];
 
-  if (writePath && !isCommand) {
-    tryWriteConfig(writePath, config, label);
+  if (writePath) {
+    writeConfig(writePath, key, server, label);
   } else {
     console.log(`
 \x1b[1m🔌 reap MCP — ${label}\x1b[0m
 
-  \x1b[2mFile: ${file}\x1b[0m
-
-\x1b[36m${config}\x1b[0m
-
-  ${isCommand ? "Run the command above in your terminal." : `Add the config above to \x1b[1m${file}\x1b[0m and restart ${label}.`}
+${steps}
 
   \x1b[2mAlso install agent skills: npx skills add ${SKILLS_SOURCE}\x1b[0m
 `);
   }
 }
 
-function tryWriteConfig(relPath, configJson, label) {
+function isObject(value) {
+  return value !== null && typeof value === "object" && !Array.isArray(value);
+}
+
+function writeConfig(relPath, key, server, label) {
   const fullPath = path.resolve(process.cwd(), relPath);
-  const dir = path.dirname(fullPath);
 
   try {
-    let existing = {};
-    if (fs.existsSync(fullPath)) {
-      try {
-        existing = JSON.parse(fs.readFileSync(fullPath, "utf8"));
-      } catch {}
-    }
+    const raw = fs.existsSync(fullPath)
+      ? fs.readFileSync(fullPath, "utf8").replace(/^\uFEFF/, "")
+      : "";
 
-    const incoming = JSON.parse(configJson);
+    // Throws on comments or trailing commas, which editors allow in these
+    // files. Never overwrite a config we can't fully read.
+    const existing = raw.trim() ? JSON.parse(raw) : {};
+    if (!isObject(existing)) throw new Error("unexpected config format");
 
-    if (existing.mcpServers && existing.mcpServers.reap) {
+    const servers = existing[key] === undefined ? {} : existing[key];
+    if (!isObject(servers)) throw new Error("unexpected config format");
+
+    const current = servers.reap;
+    const isOutdated = isObject(current) && current.url === OLD_MCP_URL;
+
+    if (current && !isOutdated) {
       console.log(`
 \x1b[32m✓ reap MCP already configured in ${relPath}\x1b[0m
 
@@ -248,32 +246,27 @@ function tryWriteConfig(relPath, configJson, label) {
       return;
     }
 
-    const merged = {
-      ...existing,
-      mcpServers: {
-        ...(existing.mcpServers || {}),
-        ...incoming.mcpServers,
-      },
-    };
+    const merged = { ...existing, [key]: { ...servers, reap: server } };
 
-    fs.mkdirSync(dir, { recursive: true });
+    fs.mkdirSync(path.dirname(fullPath), { recursive: true });
     fs.writeFileSync(fullPath, JSON.stringify(merged, null, 2) + "\n");
 
     console.log(`
-\x1b[32m✓ reap MCP server added to ${relPath}\x1b[0m
+\x1b[32m✓ reap MCP server ${isOutdated ? "updated in" : "added to"} ${relPath}\x1b[0m
 
-  Restart ${label} to connect.
+  Restart ${label} to connect, then sign in to reap when prompted.
 
   \x1b[2mAlso install agent skills: npx skills add ${SKILLS_SOURCE}\x1b[0m
 `);
-  } catch (err) {
+  } catch {
+    process.exitCode = 1;
     console.log(`
 \x1b[1m🔌 reap MCP — ${label}\x1b[0m
 
-  \x1b[33mCouldn't write to ${relPath} automatically.\x1b[0m
-  Add this to \x1b[1m${relPath}\x1b[0m manually:
+  \x1b[33mCouldn't update ${relPath} automatically, so it was left unchanged.\x1b[0m
+  Add this under \x1b[1m"${key}"\x1b[0m in \x1b[1m${relPath}\x1b[0m:
 
-\x1b[36m${configJson}\x1b[0m
+\x1b[36m"reap": ${JSON.stringify(server, null, 2)}\x1b[0m
 
   \x1b[2mAlso install agent skills: npx skills add ${SKILLS_SOURCE}\x1b[0m
 `);
